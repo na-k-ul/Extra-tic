@@ -1,0 +1,37 @@
+<%- include("partials/header") %>
+
+<main>
+    <div class="outer-container centerize">
+        <div>
+            <h1 class="centerize">Checking center</h1>
+            <% entries.forEach(element => { %>
+                <div class="ticket-box">
+                    <div class="inside-ticket">
+                        <div class="inner-detail-box">
+                            <p>Event: <span class="entries"><%= element.event %></span> </p>
+                            <p>Venue: <span class="entries"><%= element.venue %> </p>
+                            <p>No. of Tickets: <span class="entries"><%= element.no_of_tickets %></span> </p>
+                        </div>
+                        <div class="inner-detail-box">
+                            <p>MRP: <span class="entries"><%= element.mrp %></span> </p>
+                            <p>Selling Price: <span class="entries"><%= element.selling_price %></span> </p>
+                            <p>Contact: <span class="entries"><%= element.contact %></span> </p>
+                        </div>
+                        <div class="inner-detail-box">
+                            <p>Description: <span class="entries"><%= element.description %></span> </p>
+                        </div>
+                        
+                    </div>
+                    <div class="img-box">
+                        <img src="images/img.jpg">
+                    </div>
+                </div>
+                <br>
+            <%  }); %>
+            
+        </div>
+    </div>
+    
+</main>
+    
+<%- include("partials/footer") %>

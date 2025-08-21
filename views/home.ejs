@@ -1,0 +1,40 @@
+<%- include("partials/header") %>
+
+<main>
+    <div class="outer-container centerize">
+        <div>
+            <h1 class="centerize"></h1>
+            <% if(entries.length == 0){ %>
+                <h1> Such Empty....</h1>
+            <% } else{ %>
+                <% entries.reverse().forEach((element, index) => { %>
+                <div class="card">
+                    
+                    <div class="card-content">
+                        <p>Event: <b><%= element.event %></b></p>
+                        <p>Venue: <b><%= element.venue %></b></p>
+                        <p>No of Tickets: <%= element.no_of_ticket %></p>
+                        <div class="dates">Date: <b><%= element.date %></b></div>
+                        <div class="details">Description: <%= element.description %></div>
+                    </div>
+                    <div class="price-section">
+                        <div class="price-section" id="price-section-<%= index %>">
+                            <div class="price"><%= element.selling_price %></div>
+                            <br>
+                            <div class="original-price">MRP:<br><%= element.mrp %></div>
+                            <a data-index="<%= index %>" onclick="details(this)" class="price-btn">Contact Details</a>
+                        </div>
+                        <div id="contact-box-<%= index %>" class="contact-box">
+                            <p><%= element.contact %></p>
+                            <a data-index="<%= index %>" onclick="details(this)" class="price-btn">Back</a>
+                        </div>
+                    </div>
+                </div>
+                <br>
+                <% }); %>
+            <% } %>
+        </div>
+    </div>   
+</main>
+    
+<%- include("partials/footer") %>

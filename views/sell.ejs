@@ -1,0 +1,54 @@
+<%- include("partials/header") %>
+
+<main class="centerize">
+    <div class="form-container">
+        <h2>Ticket Details</h2>
+        <form action="/submit_form" method="post">
+            <div class="form-group">
+                <label for="value1">Event:</label>
+                <input type="text" placeholder="eg., IPL MI vs CSK" id="value1" name="value1" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="value2">Venue:</label>
+                <input type="text" placeholder="eg., Wankhede" id="value2" name="value2" required>
+            </div>
+
+            <div class="form-group">
+                <label for="value8">Dates:</label>
+                <input type="text" placeholder="DD-MM-YYYY" id="value8" name="value8" required>
+            </div>
+
+            <div class="form-group">
+                <label for="value3">No of tickets:</label>
+                <input type="text" placeholder="2" id="value3" name="value3" required>
+            </div>
+
+            <div class="form-group">
+                <label for="value4">Mrp:</label>
+                <input type="text" placeholder="Original Price each ticket" id="value4" name="value4">
+            </div>
+
+            <div class="form-group">
+                <label for="value5">Selling Price:</label>
+                <input type="text" placeholder="Your price each ticket" id="value5" name="value5">
+            </div>
+
+            <div class="form-group">
+                <label for="value6">Contact:</label>
+                <input type="text" placeholder="eg., Number:... OR Insta:... etc" id="value6" name="value6" required>
+            </div>
+
+            <div class="form-group description-box">
+                <label for="value7">Description:</label>
+                <input type="text" placeholder="What is this event?" id="value7" name="value7" required>
+            </div>
+
+            <div class="submit-container">
+                <input type="submit" value="Submit">
+            </div>
+        </form>
+    </div>
+</main>
+
+<%- include("partials/footer") %>
